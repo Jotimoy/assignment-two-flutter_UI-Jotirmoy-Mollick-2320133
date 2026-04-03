@@ -1,17 +1,77 @@
-# assignment_two_flutter_ui_jotirmoy_mollick_2320133
+Flutter UI Assignment
 
-A new Flutter project.
+Figma Design Link:
+https://www.figma.com/board/yUTvnb1M94dG5hUgM0jCPX/Assignment-2---Flutter-APP-UI?node-id=0-1&t=BBqP4MDbhEv8VBDb-1
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+Pages to Implement
 
-A few resources to get you started if this is your first Flutter project:
+The Figma design contains 4 pages.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Each student must complete 3 pages in total:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Page 1 – Mandatory
+2. Page 4 – Mandatory
+3. Choose ONE of the following:
+ 
+ Page 2
+ 
+ Page 3
+Students may complete all 4 pages if they wish, but the minimum requirement is 3 pages.
+
+
+Personal Information
+
+Students must replace all placeholder text with their own information.
+
+Where the design shows “STUDENT NAME” in capital letters, replace it with your own name.
+
+On Page 4 (User Profile), the following information must be included:
+
+Student Name: Your full name  
+Student ID: Your IUB ID  
+Student Email: Your IUB email (example: yourname@iub.edu.bd)  
+Bio / Story: A short personal bio or any story you would like to include.
+
+
+Navigation Requirement
+
+The bottom navigation between pages must be implemented using:
+PageView
+PageController
+A sample code snippet is available in the Figma design showing how to implement this.
+
+
+Submission Requirements
+
+Students must submit the following:
+
+1. GitHub Repository
+ 
+ Repo name: assignment-two-flutter_UI-YOUR_NAME-YOUR_IUB_ID
+ 
+ Upload the full Flutter project to GitHub
+ 
+ The repository must be Public so it can be accessed for evaluation
+ 
+ Don't put demo video in Github
+2. App Demo Video
+ 
+ A mobile screen recording of the developed app
+ 
+ The video must clearly show:
+   
+ All implemented pages
+   
+ Navigation between pages
+   
+ Click interactions and functionality
+ MUST DO: Attach the video in GOOGLE CLASS ROOM Submission
+
+Important Notes
+Follow the Figma design as closely as possible.
+Replace all placeholder information with your own details.
+Ensure navigation between pages works properly.
+Make sure the submitted GitHub repository is accessible.
+
+
